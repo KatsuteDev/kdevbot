@@ -5,7 +5,7 @@ on:
     inputs:
       ref:
         type: string
-        default: 61f5b054a0e42a6a309b4e721523008d05f9e028
+        default: 4a242cd4c2887f964e231c2ae4d6bbec2a8fa9f0
 
 jobs:
   kdevbot:
